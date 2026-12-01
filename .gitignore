@@ -1,0 +1,59 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude / Codex
+.claude/
+.codex/
+CLAUDE.md
+AGENTS.md
+
+# CMake
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# C/C++ compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.d
+*.gch
+*.pch
+
+# Debug files
+*.dSYM/
+*.dSYM
+*.pdb
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Keep info directory, but ignore everything inside it
+info/*
+!info/.gitkeep
+
+# Keep captured directory, but ignore everything inside it
+captured/*
+!captured/.gitkeep
